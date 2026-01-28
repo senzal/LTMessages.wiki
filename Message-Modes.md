@@ -1,0 +1,23 @@
+Messages can be sent to 
+
+1. Squad using the shift-enter and paste method
+2. Shift-enter and then / command 
+3. Stored in the paste buffer for later use 
+
+Squad Method - Sends a broadcast message to Squad 
+* [check]LT Mode Enabled
+* [check] Auto-send messages
+* Chat Method: Slash Command 
+* Chat Command: Squad 
+
+SubGroup Method - Sends a broadcast message to the Sub Group that the commander or LT is a member 
+* [check]LT Mode Enabled
+* [check] Auto-send messages
+* Chat Method: Slash Command 
+* Chat Command: Subgroup
+
+Direct Method - Sends a broadcast message to the squad 
+* [check]LT Mode Enabled
+* [check] Auto-send messages
+* Chat Method: Shift-Enter 
+* Chat Command: N/A 
