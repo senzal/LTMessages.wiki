@@ -2,7 +2,7 @@ Welcome to the LTMessages wiki!
 
 LT Messages is a Blish HUD plugin that helps me and others send squad broadcast messages from a configurable list. I hope this is helpful for commanders and LTs who often have to send the same message over and over during an event. 
 
-### LT messages were inspired by my helping with routine guild events. These events have standard sets of messages we want to share in squad chat. They are common but very helpful. We might all be in discord, but sometimes you need that message on the screen to make something happen, or you might have some member in the squad who can't hear. These help solve those issues and more. 
+LT messages were inspired by my helping with routine guild events. These events have standard sets of messages we want to share in squad chat. They are common but very helpful. We might all be in discord, but sometimes you need that message on the screen to make something happen, or you might have some member in the squad who can't hear. These help solve those issues and more. 
 
 The plugin has several use cases 
 
