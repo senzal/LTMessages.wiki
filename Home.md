@@ -1,20 +1,88 @@
-Welcome to the LTMessages wiki!
+# Welcome to LT Messages! 🎮
 
-LT Messages is a Blish HUD plugin that helps me and others send squad broadcast messages from a configurable list. I hope this is helpful for commanders and LTs who often have to send the same message over and over during an event. 
+**Send preset messages to any chat channel with one click!**
 
-LT messages were inspired by my helping with routine guild events. These events have standard sets of messages we want to share in squad chat. They are common but very helpful. We might all be in discord, but sometimes you need that message on the screen to make something happen, or you might have some member in the squad who can't hear. These help solve those issues and more. 
+LT Messages is a Blish HUD module designed for Guild Wars 2 Commanders and Lieutenants who need to send the same messages repeatedly during events. Whether you're running WvW squads, meta events, HP trains, or guild missions, LT Messages makes communication faster and more efficient.
 
-The plugin has several use cases 
+## ✨ Main Features
 
-1. Send messages to Squads as a commander or LT
-2. Send messages to Subgroups as a commander or LT
-3. Push the message into your clipboard to paste into a chat to send command messages for things like 
-> * Guild Recruiting - You could have command responses to questions 
-> * Repeating messages in a whisper - Maybe you need to send the same thing to some friends or more than one group or mail message 
-> * Sending a kind greeting to more than one person - Wishing some friend Happy Holidays or announcing buffs on Map Chat 
-> * Paste in some complex instructions - Explain some process to a group in Guild Chat for Guild Missions 
+### 📨 **Flexible Chat Targeting**
+Send messages to 20+ different channels:
+- Squad broadcast, subgroups, party chat
+- Map chat, say, team
+- Guild chat and all 6 guild channels
+- Direct whispers to party members (/1-/5)
+- And more!
 
+### 📋 **6 Customizable Message Lists**
+- Organize messages for different events
+- Custom names like "WvW", "Metas", "HP Trains"
+- Quick switching between lists
+- 30 default commander messages included
 
+### ⚡ **Fast & Efficient**
+- One-click message sending
+- Auto-type or clipboard mode
+- Optimized typing delay (5-150ms)
+- In-game message editor
 
+### 📖 **Built-in Help**
+- Comprehensive in-game help dialog
+- Configuration examples
+- Troubleshooting guide
+- No need to leave the game!
 
+### 🛡️ **Safe to Use**
+- LT Mode toggle prevents accidental sends
+- Uses standard keyboard input (no automation that could get you banned)
+- File-based storage with auto-reload
 
+---
+
+## 📚 Wiki Navigation
+
+- **[Getting Started](Getting-Started)** - Installation and first steps
+- **[Chat Settings](Chat-Settings)** - Understanding all settings
+- **[Message Lists](Message-Lists)** - Organizing your messages
+- **[Common Configurations](Common-Configurations)** - Ready-to-use setups
+- **[Editing Messages](Editing-Messages)** - Managing your message library
+- **[Troubleshooting](Troubleshooting)** - Common issues and solutions
+- **[Thank You](Thank-You)** - Community appreciation
+
+---
+
+## 🚀 Quick Start
+
+1. **Install**: Place `.bhm` file in `Documents\Guild Wars 2\addons\blishhud\modules\`
+2. **Enable**: Start Blish HUD and enable LT Messages
+3. **Use**: Left-click [LT] icon → Click any message to send!
+
+---
+
+## 💡 Common Use Cases
+
+### Squad Commands
+Perfect for commanders managing WvW squads, meta events, or world bosses. Send tactical commands instantly.
+
+### Event Coordination
+HP trains, meta events, guild missions - keep your squad informed with pre-made messages.
+
+### Multi-Channel Communication
+Send to map chat for recruiting, guild chat for announcements, or whispers for private coordination.
+
+### Clipboard Efficiency
+Save frequently-used text for guild recruiting, answering common questions, or sending complex instructions.
+
+---
+
+## 🔗 Links
+
+- **GitHub**: [github.com/senzal/LTMessages](https://github.com/senzal/LTMessages)
+- **Blish HUD**: [blishhud.com](https://blishhud.com/)
+- **Discord**: [Blish HUD Discord](https://discord.gg/FYKN3qh)
+
+---
+
+**Current Version**: 0.9.0
+**Created by**: Senzall
+**License**: MIT
