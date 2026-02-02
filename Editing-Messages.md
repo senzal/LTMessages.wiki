@@ -24,7 +24,7 @@ A complete guide to creating, editing, and managing your message library with th
 ┌─────────────────────────────────────────┐
 │ LT Messages Editor              [Close] │
 ├─────────────────────────────────────────┤
-│ List: [Default ▼] [Rename]             │
+│ [Defaults] [Reset All]    [Add] [Close] │
 │                                         │
 │ ┌─────────────────────────────────────┐ │
 │ │ 1. Stack                      [Edit]│ │
@@ -34,18 +34,33 @@ A complete guide to creating, editing, and managing your message library with th
 │ │                                     │ │
 │ └─────────────────────────────────────┘ │
 │                                         │
-│ [Add New Message]              [Help]  │
+│ [List: Default ▼] [Rename]     [Help]  │
 └─────────────────────────────────────────┘
 ```
 
 ### Components
 
+- **Defaults Button**: Restore default messages
+- **Reset All Button**: Clear all messages with confirmation
+- **Add Button**: Create a new message
+- **Close Button**: Close the editor (warns if unsaved changes)
+- **Message List**: Scrollable list showing 3-6 messages at a time
+- **Edit Buttons**: Modify or delete existing messages
 - **List Selector**: Choose which list (0-5) to edit
 - **Rename Button**: Change the list name (Lists 1-5 only)
-- **Message List**: Scrollable list showing all messages
-- **Edit Buttons**: Modify or delete existing messages
-- **Add New Message**: Create a new message
 - **Help Button**: Open the comprehensive help dialog
+
+### Auto-Save Behavior
+
+**Messages save immediately!** When you click "Save" in the edit dialog:
+- ✅ The message is saved to the active list
+- ✅ Changes are written to disk instantly
+- ✅ No additional "Save All" step needed
+
+**Unsaved Changes Protection** (New in v0.9.1):
+- Warns when switching lists with unsaved edits
+- Warns when closing editor with unsaved edits
+- Options: Save & Switch/Close, Discard & Switch/Close, or Cancel
 
 ---
 
@@ -55,19 +70,19 @@ A complete guide to creating, editing, and managing your message library with th
 
 1. **Open the editor** (right-click [LT] icon)
 2. **Select the list** you want to add to
-3. **Click "Add New Message"** at the bottom
+3. **Click "Add"** button at the top
 4. **Type your message** (up to 199 characters)
-5. **Click "Save"**
+5. **Click "Save"** - Message is saved immediately to disk!
 
 ### Example
 
 **Scenario**: Adding a WvW rally call
 
 1. Select "List 1 (WvW)" from dropdown
-2. Click "Add New Message"
+2. Click "Add" button
 3. Type: `Rally on tag! Res your allies!`
 4. Click "Save"
-5. Message appears in the list!
+5. Message appears in the list and is saved to file immediately!
 
 ---
 
@@ -79,13 +94,15 @@ A complete guide to creating, editing, and managing your message library with th
 2. **Find the message** you want to change
 3. **Click "Edit"** next to that message
 4. **Modify the text**
-5. **Click "Save"** to confirm changes
+5. **Click "Save"** - Changes are saved immediately to disk!
 
 ### Tips
 
 - You can completely rewrite the message
 - Maximum length: **199 characters**
-- Changes are **immediate** (no restart needed)
+- Changes are **saved immediately** (no restart needed)
+- **Auto-save**: The entire list is saved to disk when you click Save
+- If you try to switch lists or close with unsaved changes, you'll get a warning
 
 ---
 
@@ -290,7 +307,8 @@ If you reinstall Blish HUD or the module, you can restore your messages by copyi
 ### Changes Don't Appear
 
 - Make sure you clicked **Save** after editing
-- The editor saves immediately - no restart needed
+- Messages are **auto-saved immediately** to disk - no restart needed
+- The entire list saves when you click Save on any individual message
 - If messages still don't update, check the file isn't read-only
 
 ### Can't Edit a Message
@@ -298,6 +316,14 @@ If you reinstall Blish HUD or the module, you can restore your messages by copyi
 - Try closing and reopening the editor
 - Make sure Blish HUD has write permissions to the messages.txt file
 - Check that the file isn't open in another program
+
+### Unsaved Changes Warning Appearing
+
+- This is a safety feature (new in v0.9.1)
+- Appears when you try to switch lists or close editor with unsaved changes
+- Choose "Save & Switch/Close" to keep your changes
+- Choose "Discard & Switch/Close" to abandon changes
+- Choose "Cancel" to continue editing
 
 ### Message Got Deleted Accidentally
 

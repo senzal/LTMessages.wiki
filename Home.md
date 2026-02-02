@@ -47,6 +47,7 @@ Send messages to 20+ different channels:
 - **[Common Configurations](Common-Configurations)** - Ready-to-use setups
 - **[Editing Messages](Editing-Messages)** - Managing your message library
 - **[Troubleshooting](Troubleshooting)** - Common issues and solutions
+- **[Releases](Releases)** - Version history and release notes
 - **[Thank You](Thank-You)** - Community appreciation
 
 ---
@@ -83,6 +84,6 @@ Save frequently-used text for guild recruiting, answering common questions, or s
 
 ---
 
-**Current Version**: 0.9.0
+**Current Version**: 0.9.1
 **Created by**: Senzall
 **License**: MIT

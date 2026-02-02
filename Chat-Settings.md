@@ -195,6 +195,25 @@ Prevents accidental message sends when you're **not** in a commanding/LT role.
 - Hide if you need screen space
 - Can still use keybinds when hidden
 
+### Mode Tooltip (New in v0.9.1)
+The [LT] corner icon tooltip now shows your active mode configuration:
+
+```
+LT Messages
+Left-click: Show messages
+Right-click: Open editor
+LT Mode: ENABLED
+Mode: Enter | Send | Squad
+```
+
+This displays:
+- **Chat Focus**: Shift+Enter or Enter
+- **Chat Action**: Send or Paste Only
+- **Chat Command**: Default, Squad, Map, etc.
+- Updates automatically when you change settings
+
+Perfect for confirming your configuration at a glance without opening settings!
+
 ### Keybinds
 - **Popup Keybind**: Open message popup anywhere
 - **Toggle LT Mode**: Quick on/off switch

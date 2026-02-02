@@ -24,7 +24,7 @@ This guide will help you install and start using LT Messages in just a few minut
 **If you prefer to install manually:**
 
 1. Go to [LT Messages Releases](https://github.com/senzal/LTMessages/releases)
-2. Download the latest `.bhm` file (e.g., `bh.lt.messages_0.9.0.bhm`)
+2. Download the latest `.bhm` file (e.g., `bh.lt.messages_0.9.1.bhm`)
 3. Navigate to: `Documents\Guild Wars 2\addons\blishhud\modules\`
 4. Place the `.bhm` file in this folder
 5. Restart Blish HUD (or reload modules if Blish is running)
