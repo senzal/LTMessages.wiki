@@ -4,6 +4,25 @@ Complete changelog and release notes for all LT Messages versions.
 
 ---
 
+## v1.1.0 (release pending)
+
+Requires Blish HUD 1.3.0 or newer.
+
+- "Send as squad broadcast" checkbox with a line showing where messages go
+- Settings tab in the editor, message reordering, list switching from the popup
+- Messages are pasted instead of typed, and your clipboard is restored
+- Fixes: deleted messages returning, selected list forgotten, possible crash in Paste Only mode
+- Right-clicking the icon no longer opens the editor
+
+---
+
+## v1.0.1
+
+- Two-tab editor with an About panel
+- Documentation and Ko-fi links
+
+---
+
 ## Version 0.9.1 - February 1, 2026
 **UX Improvements Release**
 

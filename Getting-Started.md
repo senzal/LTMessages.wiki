@@ -1,208 +1,43 @@
-# Getting Started with LT Messages
+# Getting Started
 
-Get up and running in under 2 minutes! This guide will have you sending your first squad message immediately.
+## 1. Install
 
----
+**From Blish HUD (easiest):** open the module repo in Blish HUD, find **LT Messages**, install it and enable it under **Manage Modules**. There is also a [module page](https://blishhud.com/modules/?module=bh.lt.messages) on the Blish HUD site.
 
-## 📥 Step 1: Installation
+**By hand:**
 
-### Recommended: Install via Blish HUD (Easiest!)
+1. Download the `.bhm` file from [Releases](https://github.com/senzal/LTMessages/releases)
+2. Put it in `Documents\Guild Wars 2\addons\blishhud\modules\`
+3. Remove any older LT Messages `.bhm` files from that folder (close Blish HUD first)
+4. Start Blish HUD and enable the module
 
-1. Visit the [LT Messages module page](https://blishhud.com/modules/?module=bh.lt.messages)
-2. Click **"Install with Blish HUD"**
-3. Blish HUD will automatically download and install the module
-4. Enable the module in **Manage Modules**
+Version 1.1.0 needs Blish HUD 1.3.0 or newer.
 
-✅ **Done!** You should now see the **[LT]** icon in your Blish HUD corner menu.
+## 2. Send your first message
 
-**Need help?** See the [Blish HUD installation guide](https://blishhud.com/docs/user/guides/installing-modules) for detailed instructions.
+1. Be in game, and not typing in a text box
+2. Left-click the **LT Messages** icon at the top of the screen
+3. Click a message
 
----
+By default it goes out as a **squad broadcast**, which only works if you are a **commander or lieutenant** in a squad.
 
-### Alternative: Manual Installation
+**Not commanding yet?** Open the settings and untick **Send as squad broadcast**, then set **Chat Command** to **Say** to try it safely.
 
-**If you prefer to install manually:**
+## 3. Make it yours
 
-1. Go to [LT Messages Releases](https://github.com/senzal/LTMessages/releases)
-2. Download the latest `.bhm` file (e.g., `bh.lt.messages_0.9.1.bhm`)
-3. Navigate to: `Documents\Guild Wars 2\addons\blishhud\modules\`
-4. Place the `.bhm` file in this folder
-5. Restart Blish HUD (or reload modules if Blish is running)
-6. Enable in **Manage Modules** → **LT Messages**
+Click **Edit messages** at the bottom of the popup:
 
----
+- **Messages** tab: your lists and messages
+- **Settings** tab: where messages go, keybinds and more
+- **Help and About** tab: a short guide in game
 
-## 🚀 Step 2: Send Your First Message!
+## The popup
 
-**The module works immediately with smart defaults - no configuration needed!**
+- The button at the top shows the current list. Click it to switch lists.
+- Close it with **X**, **Escape**, or by clicking elsewhere.
+- It only opens while you are in game with the world map closed.
 
-### In Guild Wars 2:
+## Next
 
-1. **Start or join a squad** (press 'P' and click "Join or Create Squad")
-2. **Press Shift+Enter** to open squad chat (verify it says "Squad:" in the chat box)
-3. **Press Escape** to close the chat box
-4. **Left-click the [LT] icon** in Blish HUD
-5. **Click "Stack"** (or any message from the popup)
-6. **Watch the magic!** 🎉
-   - Chat opens automatically
-   - Message types itself
-   - Sends to squad chat
-   - You're done!
-
-**That's it!** You just sent your first LT message.
-
----
-
-## 💡 What Just Happened?
-
-LT Messages comes pre-configured with sensible defaults:
-
-- ✅ **LT Mode**: ON (ready to send messages)
-- ✅ **Chat Focus**: Shift+Enter (opens squad chat directly)
-- ✅ **Chat Action**: Send (auto-type and send)
-- ✅ **Chat Command**: Default (uses squad chat when you press Shift+Enter)
-- ✅ **30 default messages**: Stack, Push, Pull Back, and more!
-
-The module works great out-of-the-box for most commanders. You can customize everything later if needed.
-
----
-
-## 🎨 Quick Customization
-
-### Change a Message
-
-1. **Right-click the [LT] icon** → Editor opens
-2. Click **Edit** next to any message
-3. Type your new message
-4. Click **Save** (saves immediately!)
-
-### Add a New Message
-
-1. **Right-click the [LT] icon** → Editor opens
-2. Click **Add** button at the top
-3. Type your message (up to 199 characters)
-4. Click **Save**
-
-### Rename a Message List
-
-1. Open the editor
-2. Select a list from the dropdown (List 1-5)
-3. Click **Rename**
-4. Give it a name like "WvW" or "Metas"
-5. Click **OK**
-
----
-
-## 🎯 Understanding the Basics
-
-### The [LT] Icon
-
-- **Left-click**: Show message popup (click any message to send)
-- **Right-click**: Open message editor
-- **Tooltip**: Hover to see current mode settings (new in v0.9.1!)
-
-### LT Mode Toggle
-
-**LT Mode** is the master on/off switch:
-- ✅ **ON**: Messages send normally (default)
-- ❌ **OFF**: Messages won't send (safety mode)
-
-**When to turn it OFF**: When you're not commanding and don't want to accidentally send squad messages!
-
-**How to toggle**: Module Settings → LT Mode Enabled checkbox
-
-**Pro tip**: Set a keybind for quick toggling (Module Settings → Toggle LT Mode keybind)
-
-### Message Lists (0-5)
-
-You have **6 separate message lists** for organizing messages by event type:
-
-- **List 0 (Default)**: 30 general commander messages (included)
-- **Lists 1-5**: Empty, ready for your custom messages
-
-**Examples**:
-- List 1: "WvW Tactics"
-- List 2: "Meta Events"
-- List 3: "HP Trains"
-- List 4: "Guild Missions"
-- List 5: "Map Chat Recruiting"
-
-Switch lists using the dropdown in the editor!
-
----
-
-## ⚙️ Advanced Settings (Optional)
-
-**Most users don't need to change these!** But if you want to customize:
-
-### Find Module Settings
-1. Open Blish HUD
-2. Click **Settings** (gear icon)
-3. Navigate to **Module Settings**
-4. Find **LT Messages**
-
-### Chat Focus
-How to open the chat box:
-- **Shift+Enter** (default): Opens squad chat directly - best for commanders
-- **Enter**: Opens last used chat - flexible for multi-channel use
-
-### Chat Action
-What happens when you click a message:
-- **Send** (default): Automatically types and sends - fastest
-- **Paste Only**: Copies to clipboard (Ctrl+V to paste) - manual control
-
-### Chat Command
-Which channel to send to (20+ options!):
-- **Default** (recommended): Uses current chat (squad when you use Shift+Enter)
-- **/squad**: Always sends to squad broadcast
-- **/map**: Always sends to map chat
-- **/party**, **/guild**, **/say**, and many more!
-
-See [Chat Settings](Chat-Settings) for detailed explanations of all settings.
-
----
-
-## 🆘 Troubleshooting
-
-### Message Didn't Send?
-
-**Check these:**
-1. Is LT Mode enabled? (check module settings)
-2. Are you in a squad? (press 'P' to verify)
-3. Did you press Shift+Enter first to verify squad chat works?
-
-**Still having issues?** See the full [Troubleshooting](Troubleshooting) guide.
-
-### Want Different Behavior?
-
-See [Common Configurations](Common-Configurations) for ready-to-use setups:
-- WvW Commander
-- Meta Event Leader
-- HP Train Guide
-- Map Chat Recruiting
-- And more!
-
----
-
-## 📖 Next Steps
-
-Now that you've sent your first message, explore more features:
-
-- **[Editing Messages](Editing-Messages)** - Create custom messages for your events
-- **[Message Lists](Message-Lists)** - Organize messages by event type
-- **[Chat Settings](Chat-Settings)** - Deep dive into all settings
-- **[Common Configurations](Common-Configurations)** - Pre-made setups for different roles
-
-### In-Game Help
-
-**Don't leave the game!** Click the **Help** button in the editor for a comprehensive in-game guide covering:
-- Quick start instructions
-- All settings explained
-- Common configurations
-- Troubleshooting tips
-
----
-
-**Happy commanding!** 🎖️
-
-*Remember: The defaults work great - don't feel pressured to customize everything right away. Use it, learn what you like, then tweak as needed!*
+- [Chat Settings](Chat-Settings)
+- [Editing Messages](Editing-Messages)

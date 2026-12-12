@@ -32,7 +32,7 @@ To everyone who joins squads, follows tags, and makes Guild Wars 2 the incredibl
 Massive thanks to **Freesnow**, **dlamkins**, and the entire Blish HUD development team for creating such an incredible overlay framework. Blish HUD's powerful API, excellent documentation, and commitment to user experience made building LT Messages possible.
 
 - **Thank you for**: Clean APIs, comprehensive module system, active development
-- **Thank you for**: A safe, detection-free overlay that respects ArenaNet's policies
+- **Thank you for**: A safe overlay built with ArenaNet's policies in mind
 - **Thank you for**: An amazing community and Discord support
 
 Without Blish HUD, this module simply wouldn't exist.

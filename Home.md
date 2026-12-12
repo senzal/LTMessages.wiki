@@ -1,89 +1,41 @@
-# Welcome to LT Messages! 🎮
+# Welcome to LT Messages
 
-**Send preset messages to any chat channel with one click!**
+**Send preset messages to your squad or chat with one click.**
 
-LT Messages is a Blish HUD module designed for Guild Wars 2 Commanders and Lieutenants who need to send the same messages repeatedly during events. Whether you're running WvW squads, meta events, HP trains, or guild missions, LT Messages makes communication faster and more efficient.
+LT Messages is a Blish HUD module for Guild Wars 2 commanders and lieutenants who send the same messages again and again: WvW squads, meta events, HP trains, guild missions.
 
-## ✨ Main Features
+> These pages describe **version 1.1.0**, which needs **Blish HUD 1.3.0 or newer**. Until 1.1.0 appears in the Blish HUD module list, the version you can install there is 1.0.1.
 
-### 📨 **Flexible Chat Targeting**
-Send messages to 20+ different channels:
-- Squad broadcast, subgroups, party chat
-- Map chat, say, team
-- Guild chat and all 6 guild channels
-- Direct whispers to party members (/1-/5)
-- And more!
+## What it does
 
-### 📋 **6 Customizable Message Lists**
-- Organize messages for different events
-- Custom names like "WvW", "Metas", "HP Trains"
-- Quick switching between lists
-- 30 default commander messages included
+- **One click, one message**, as a squad broadcast or in normal chat
+- **Channel commands**: squad, subgroup, map, say, party, team, guild and more
+- **6 message lists** with your own names
+- **In-game editor**: add, edit, reorder and delete, plus all the settings
+- **LT Mode** switch so nothing is sent by accident
 
-### ⚡ **Fast & Efficient**
-- One-click message sending
-- Auto-type or clipboard mode
-- Optimized typing delay (5-150ms)
-- In-game message editor
+## Quick start
 
-### 📖 **Built-in Help**
-- Comprehensive in-game help dialog
-- Configuration examples
-- Troubleshooting guide
-- No need to leave the game!
+1. Install the module and enable it (see [Getting Started](Getting-Started))
+2. Left-click the **LT Messages** icon
+3. Click a message
 
-### 🛡️ **Safe to Use**
-- LT Mode toggle prevents accidental sends
-- Uses standard keyboard input (no automation that could get you banned)
-- File-based storage with auto-reload
+## Pages
 
----
+- **[Getting Started](Getting-Started)**: install and send your first message
+- **[Chat Settings](Chat-Settings)**: every setting explained
+- **[Common Configurations](Common-Configurations)**: ready-to-use setups
+- **[Message Lists](Message-Lists)**: organize messages by activity
+- **[Editing Messages](Editing-Messages)**: the editor and the message files
+- **[Troubleshooting](Troubleshooting)**: when something does not send
+- **[Releases](Releases)**: version history
 
-## 📚 Wiki Navigation
+## Links
 
-- **[Getting Started](Getting-Started)** - Installation and first steps
-- **[Chat Settings](Chat-Settings)** - Understanding all settings
-- **[Message Lists](Message-Lists)** - Organizing your messages
-- **[Common Configurations](Common-Configurations)** - Ready-to-use setups
-- **[Editing Messages](Editing-Messages)** - Managing your message library
-- **[Troubleshooting](Troubleshooting)** - Common issues and solutions
-- **[Releases](Releases)** - Version history and release notes
-- **[Thank You](Thank-You)** - Community appreciation
+- [GitHub](https://github.com/senzal/LTMessages)
+- [Documentation](https://senzall.com/ltmessages)
+- [Blish HUD Discord](https://discord.gg/FYKN3qh)
 
 ---
 
-## 🚀 Quick Start
-
-1. **Install**: Place `.bhm` file in `Documents\Guild Wars 2\addons\blishhud\modules\`
-2. **Enable**: Start Blish HUD and enable LT Messages
-3. **Use**: Left-click [LT] icon → Click any message to send!
-
----
-
-## 💡 Common Use Cases
-
-### Squad Commands
-Perfect for commanders managing WvW squads, meta events, or world bosses. Send tactical commands instantly.
-
-### Event Coordination
-HP trains, meta events, guild missions - keep your squad informed with pre-made messages.
-
-### Multi-Channel Communication
-Send to map chat for recruiting, guild chat for announcements, or whispers for private coordination.
-
-### Clipboard Efficiency
-Save frequently-used text for guild recruiting, answering common questions, or sending complex instructions.
-
----
-
-## 🔗 Links
-
-- **GitHub**: [github.com/senzal/LTMessages](https://github.com/senzal/LTMessages)
-- **Blish HUD**: [blishhud.com](https://blishhud.com/)
-- **Discord**: [Blish HUD Discord](https://discord.gg/FYKN3qh)
-
----
-
-**Current Version**: 0.9.1
-**Created by**: Senzall
-**License**: MIT
+Created by Senzall. MIT License.
